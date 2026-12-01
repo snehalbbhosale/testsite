@@ -4,7 +4,7 @@
 }
 
 .cards-container .default-content-wrapper h2 {
-  border-left: 4px solid hsla(43, 51%, 69%, 0.5);
+  border-left: 4px solid hsl(43deg 51% 69% / 50%);
   padding-left: 24px;
   font-size: 1.3125rem;
   font-weight: 500;
