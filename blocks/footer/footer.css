@@ -110,7 +110,7 @@ footer {
 }
 
 .footer-legal .default-content-wrapper > ul > li > a:hover {
-  color: #d8c186;
+  color: #f8f7f7;
 }
 
 /* Copyright line */
@@ -153,7 +153,7 @@ footer {
 }
 
 .footer-nav .default-content-wrapper > ul > li > ul > li > a:hover {
-  color: #d8c186;
+  color: #f8f7f7;
 }
 
 /* ── Responsive ─────────────────────────────────────────────── */

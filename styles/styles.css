@@ -361,11 +361,22 @@ main .section.dark a:hover {
 
 /* Block-specific section overrides — placed after section metadata to always win */
 main > .section.hero-container,
-main > .section.video-container,
-main > .section.teaser-container {
+main > .section.video-container {
   background-color: #2a2a29;
   margin: 0;
   padding: 0;
+}
+
+main > .section.teaser-container {
+  background-color: #2a2a29;
+  margin: 0;
+  padding: 2rem 0;
+}
+
+@media (width >= 992px) {
+  main > .section.teaser-container {
+    padding: 3.5rem 0;
+  }
 }
 
 main > .section.carousel-container {

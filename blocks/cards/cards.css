@@ -1,3 +1,42 @@
+/* ── Section header above cards ("Ready to stay ahead?") ── */
+.cards-container .default-content-wrapper {
+  padding-bottom: 32px;
+}
+
+.cards-container .default-content-wrapper h2 {
+  border-left: 4px solid hsla(43, 51%, 69%, 0.5);
+  padding-left: 24px;
+  font-size: 1.3125rem;
+  font-weight: 500;
+  letter-spacing: -0.013rem;
+  line-height: 120%;
+  color: #fff;
+  max-width: 640px;
+  margin: 0 0 12px;
+}
+
+.cards-container .default-content-wrapper p {
+  padding-left: 28px;
+  color: rgb(255 255 255 / 72%);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  max-width: 640px;
+  margin: 0;
+}
+
+@media (width >= 992px) {
+  .cards-container .default-content-wrapper h2 {
+    font-size: 1.8125rem;
+    letter-spacing: -0.018rem;
+    max-width: 760px;
+  }
+
+  .cards-container .default-content-wrapper p {
+    font-size: 1rem;
+    max-width: 760px;
+  }
+}
+
 /* ── Cards container: Bootstrap-style flex grid ─────────── */
 .cards > ul {
   list-style: none;

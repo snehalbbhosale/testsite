@@ -1,20 +1,28 @@
 .video-container .video-wrapper {
   max-width: unset;
   padding: 0;
+  overflow: hidden;
 }
 
 /* ── Block wrapper — explicit #2a2a29 matches SGWS sgcorp-container ── */
 .video {
+  box-sizing: border-box;
   background-color: #2a2a29;
   margin: 0 auto;
   max-width: 1440px;
   width: 100%;
-  padding: 2rem 0;
+  padding: 2rem 1.5rem;
+}
+
+@media (width >= 768px) {
+  .video {
+    padding: 2rem 4.75rem;
+  }
 }
 
 @media (width >= 992px) {
   .video {
-    padding: 3.5rem 0;
+    padding: 3.5rem 8.625rem;
   }
 }
 
@@ -23,22 +31,9 @@
   aspect-ratio: 16 / 9;
 }
 
-.video > div {
-  display: flex;
-  justify-content: center;
-}
-
-/* ── iframe / inline video container (injected by JS) — max-width 992px mobile, 100% at desktop */
-.video > div > div[style] {
+/* ── YouTube/Vimeo embed wrapper (appended directly to .video by JS) ── */
+.video > div[style] {
   width: 100%;
-  max-width: 992px;
-  flex: 1;
-}
-
-@media (width >= 992px) {
-  .video > div > div[style] {
-    max-width: 100%;
-  }
 }
 
 /* ── Poster / placeholder ─────────────────────────────────── */
