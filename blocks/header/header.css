@@ -154,9 +154,6 @@ header nav .nav-brand img {
   height: 48px;
   width: auto;
   display: block;
-
-  /* Invert dark logo to white for dark background */
-  filter: brightness(0) invert(1);
 }
 
 /* sections */
