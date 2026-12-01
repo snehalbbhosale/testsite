@@ -1,27 +1,139 @@
+/* ── Section header above cards ("Ready to stay ahead?") ── */
+.cards-container .default-content-wrapper {
+  padding-bottom: 32px;
+}
+
+.cards-container .default-content-wrapper h2 {
+  border-left: 4px solid hsl(43deg 51% 69% / 50%);
+  padding-left: 24px;
+  font-size: 1.3125rem;
+  font-weight: 500;
+  letter-spacing: -0.013rem;
+  line-height: 120%;
+  color: #fff;
+  max-width: 640px;
+  margin: 0 0 12px;
+}
+
+.cards-container .default-content-wrapper p {
+  padding-left: 28px;
+  color: rgb(255 255 255 / 72%);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  max-width: 640px;
+  margin: 0;
+}
+
+@media (width >= 992px) {
+  .cards-container .default-content-wrapper h2 {
+    font-size: 1.8125rem;
+    letter-spacing: -0.018rem;
+    max-width: 760px;
+  }
+
+  .cards-container .default-content-wrapper p {
+    font-size: 1rem;
+    max-width: 760px;
+  }
+}
+
+/* ── Cards container: Bootstrap-style flex grid ─────────── */
 .cards > ul {
   list-style: none;
-  margin: 0;
+  margin: 0 -12px;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
-  gap: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 0;
 }
 
 .cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
+  flex: 0 0 auto;
+  width: 100%;
+  padding: 0 12px;
+  box-sizing: border-box;
 }
 
-.cards .cards-card-body {
-  margin: 16px;
+/* ── Card inner — dark card matching SGWS #323231 ───────── */
+.cards .cards-card-inner {
+  background-color: #323231;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .cards .cards-card-image {
   line-height: 0;
+  flex-shrink: 0;
 }
 
 .cards > ul > li img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
+  display: block;
+}
+
+/* ── Card body ───────────────────────────────────────────── */
+.cards .cards-card-body {
+  padding: 36px 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* "Liquid Insights" label — light on dark card */
+.cards .cards-card-body > p:first-child strong {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 70%);
+  margin-bottom: 8px;
+}
+
+.cards .cards-card-body h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin: 0 0 1.125rem;
+  color: #f8f7f7;
+  overflow-wrap: break-word;
+}
+
+.cards .cards-card-body p {
+  font-size: 1rem;
+  color: #f8f7f7;
+  line-height: 1.4;
+  font-weight: 300;
+  margin: 0 0 8px;
+  overflow-wrap: break-word;
+}
+
+/* "Read article" link — lighter gold on dark card */
+.cards .cards-card-body > p:last-child a:any-link {
+  color: #e2d1a4;
+  font-weight: 500;
+  font-size: 0.875rem;
+  text-decoration: underline;
+}
+
+.cards .cards-card-body > p:last-child a:hover {
+  color: #d8c186;
+  text-decoration: underline;
+}
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (width >= 768px) {
+  .cards > ul > li {
+    width: 50%;
+  }
+}
+
+@media (width >= 992px) {
+  .cards > ul > li {
+    width: 33.33%;
+  }
 }

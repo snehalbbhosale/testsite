@@ -1,0 +1,128 @@
+/* Standard section wrapper applies — teaser is NOT full viewport width */
+
+/* ── Block background — transparent, inherits section/body dark bg ── */
+.teaser {
+  background-color: transparent;
+}
+
+/* ── Two-column image + text layout ──────────────────────── */
+.teaser > div {
+  display: flex;
+  align-items: stretch;
+}
+
+.teaser .teaser-image-col {
+  flex: 1;
+  overflow: hidden;
+  line-height: 0;
+  min-height: 400px;
+}
+
+.teaser .teaser-image-col picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.teaser .teaser-image-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.teaser .teaser-text-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 56px 72px;
+  background-color: transparent;
+}
+
+.teaser .teaser-text-col h2 {
+  font-size: 1.8125rem;
+  font-weight: 400;
+  letter-spacing: -0.018rem;
+  line-height: 120%;
+  margin: 0 0 20px;
+  color: #fff;
+}
+
+.teaser .teaser-text-col p {
+  font-size: 1.0625rem;
+  color: rgb(255 255 255 / 75%);
+  line-height: 1.6;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.teaser .teaser-text-col .button-wrapper {
+  margin-top: 24px;
+  margin-bottom: 0;
+}
+
+.teaser .teaser-text-col .button.primary {
+  border-radius: 3.125rem;
+  background-color: #d8c186;
+  border-color: #d8c186;
+  color: #2a2a29;
+  padding: 10px 24px;
+  font-weight: 500;
+  min-height: 44px;
+}
+
+.teaser .teaser-text-col .button.primary:hover {
+  background-color: #bfa970;
+  border-color: #bfa970;
+}
+
+/* ── Text-only teaser — section wrapper handles horizontal padding, section handles vertical ── */
+.teaser > div > .teaser-text-col:only-child {
+  flex: 1;
+  padding: 0;
+  text-align: left;
+  background-color: transparent;
+  min-height: unset;
+}
+
+/* Gold vertical accent line before "Unveiling" heading */
+.teaser > div > .teaser-text-col:only-child h2 {
+  border-left: 4px solid #d8c186;
+  padding-left: 24px;
+  font-size: 1.8125rem;
+}
+
+.teaser > div > .teaser-text-col:only-child p {
+  padding-left: 28px;
+  font-size: 1.125rem;
+  letter-spacing: -0.011rem;
+  line-height: 140%;
+}
+
+@media (width >= 992px) {
+  .teaser > div > .teaser-text-col:only-child h2 {
+    font-size: 2.25rem;
+  }
+
+  .teaser > div > .teaser-text-col:only-child p {
+    font-size: 1.25rem;
+  }
+}
+
+/* ── Mobile ───────────────────────────────────────────────── */
+@media (width < 768px) {
+  .teaser > div {
+    flex-direction: column;
+  }
+
+  .teaser .teaser-image-col {
+    min-height: 240px;
+  }
+
+  .teaser .teaser-text-col {
+    padding: 36px 24px;
+  }
+
+  /* `:only-child` padding comes from section (vertical) + wrapper (horizontal) — no override */
+}

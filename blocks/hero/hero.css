@@ -5,23 +5,75 @@
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
+  background-color: #2a2a29;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+/* Inner content row: max-width + padding (matches SGWS .cmp-teaser__content) */
+.hero > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 54px 2rem 32px;
+  box-sizing: border-box;
+  width: 100%;
 }
 
+/* Title column */
+.hero .hero-title {
+  width: 100%;
+  padding-bottom: 24px;
+}
+
+.hero .hero-title h1 {
+  color: #fff;
+  font-size: 1.9375rem;
+  font-weight: 400;
+  letter-spacing: -0.058rem;
+  line-height: 120%;
+  margin: 0;
+}
+
+/* Description + CTA column */
+.hero .hero-desc {
+  width: 100%;
+}
+
+.hero .hero-desc p {
+  color: rgb(255 255 255 / 85%);
+  font-size: 1.125rem;
+  font-weight: 300;
+  letter-spacing: -0.011rem;
+  line-height: 140%;
+  margin-bottom: 8px;
+}
+
+.hero .hero-desc p a:any-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 24px;
+  padding: 10px 24px;
+  background-color: #d8c186;
+  color: #2a2a29;
+  text-decoration: none;
+  border-radius: 3.125rem;
+  font-weight: 500;
+  font-size: 1rem;
+  min-height: 44px;
+  transition: background-color 0.2s ease;
+}
+
+.hero .hero-desc p a:hover {
+  background-color: #bfa970;
+  color: #2a2a29;
+}
+
+/* Background picture */
 .hero picture {
   position: absolute;
   z-index: -1;
   inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
 }
 
 .hero img {
@@ -30,8 +82,49 @@
   height: 100%;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+@media (width >= 768px) {
+  .hero > div {
+    padding: 66px 5.75rem 32px;
+  }
+
+  .hero .hero-title h1 {
+    font-size: 3rem;
+    letter-spacing: -0.09rem;
+    line-height: 110%;
+  }
+
+  .hero .hero-desc p {
+    font-size: 1.188rem;
+    letter-spacing: -0.012rem;
+  }
+}
+
+@media (width >= 992px) {
+  .hero > div {
+    flex-direction: row;
+    padding: 96px 10.125rem 56px;
+  }
+
+  .hero .hero-title {
+    width: 50%;
+    padding-bottom: 0;
+  }
+
+  .hero .hero-desc {
+    width: 50%;
+    padding-left: 48px;
+  }
+
+  .hero .hero-title h1 {
+    font-size: 3.5rem;
+    letter-spacing: -0.105rem;
+    line-height: 110%;
+  }
+
+  .hero .hero-desc p {
+    font-size: 1.25rem;
+    font-weight: 300;
+    letter-spacing: -0.013rem;
+    line-height: 140%;
   }
 }
