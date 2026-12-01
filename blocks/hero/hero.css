@@ -16,7 +16,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(42, 42, 41, 0.6);
+  background: rgb(42 42 41 / 60%);
   z-index: 0;
   pointer-events: none;
 }
@@ -32,7 +32,7 @@
 }
 
 .hero h1 {
-  color: #ffffff;
+  color: #fff;
   font-size: 3.5rem;
   font-weight: 400;
   letter-spacing: -0.105rem;
@@ -42,7 +42,7 @@
 }
 
 .hero p {
-  color: rgba(255, 255, 255, 0.85);
+  color: rgb(255 255 255 / 85%);
   font-size: 1.125rem;
   font-weight: 300;
   line-height: 1.5;

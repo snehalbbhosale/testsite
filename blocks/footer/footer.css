@@ -2,7 +2,7 @@ footer {
   background-color: #2a2a29;
   color: #fff;
   font-family: var(--body-font-family);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgb(255 255 255 / 10%);
 }
 
 /* ── Single row: nav columns (left) | social+legal (right) ── */
@@ -39,40 +39,6 @@ footer {
 
 .footer-nav .default-content-wrapper > ul > li {
   min-width: 140px;
-}
-
-/* Column heading (Resources / Login) */
-.footer-nav .default-content-wrapper > ul > li > strong {
-  display: block;
-  color: #fff;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 20px;
-  line-height: 1.4;
-}
-
-.footer-nav .default-content-wrapper > ul > li > ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.footer-nav .default-content-wrapper > ul > li > ul > li {
-  margin-bottom: 10px;
-}
-
-.footer-nav .default-content-wrapper > ul > li > ul > li > a:any-link {
-  color: rgba(255, 255, 255, 0.72);
-  text-decoration: none;
-  font-size: 0.9375rem;
-  font-weight: 300;
-  line-height: 1.5;
-}
-
-.footer-nav .default-content-wrapper > ul > li > ul > li > a:hover {
-  color: #d8c186;
 }
 
 /* ── Right side column ──────────────────────────────────────── */
@@ -132,13 +98,13 @@ footer {
 
 .footer-legal .default-content-wrapper > ul > li + li::before {
   content: '|';
-  color: rgba(255, 255, 255, 0.28);
+  color: rgb(255 255 255 / 28%);
   margin: 0 8px;
   font-size: 0.75rem;
 }
 
 .footer-legal .default-content-wrapper > ul > li > a:any-link {
-  color: rgba(255, 255, 255, 0.52);
+  color: rgb(255 255 255 / 52%);
   text-decoration: none;
   font-size: 0.8125rem;
   font-weight: 300;
@@ -150,11 +116,45 @@ footer {
 
 /* Copyright line */
 .footer-legal .default-content-wrapper > p {
-  color: rgba(255, 255, 255, 0.4);
+  color: rgb(255 255 255 / 40%);
   font-size: 0.8125rem;
   font-weight: 300;
   margin: 0;
   line-height: 1.6;
+}
+
+/* Column heading (Resources / Login) */
+.footer-nav .default-content-wrapper > ul > li > strong {
+  display: block;
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.footer-nav .default-content-wrapper > ul > li > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-nav .default-content-wrapper > ul > li > ul > li {
+  margin-bottom: 10px;
+}
+
+.footer-nav .default-content-wrapper > ul > li > ul > li > a:any-link {
+  color: rgb(255 255 255 / 72%);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.footer-nav .default-content-wrapper > ul > li > ul > li > a:hover {
+  color: #d8c186;
 }
 
 /* ── Responsive ─────────────────────────────────────────────── */

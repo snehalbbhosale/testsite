@@ -28,8 +28,7 @@
   justify-content: center;
 }
 
-/* ── iframe / inline video container (injected by JS) ────── */
-/* matches SGWS: max-width 992px mobile, 100% at desktop */
+/* ── iframe / inline video container (injected by JS) — max-width 992px mobile, 100% at desktop */
 .video > div > div[style] {
   width: 100%;
   max-width: 992px;
@@ -87,14 +86,14 @@
   height: 56px;
   border-radius: 50%;
   border: 2px solid #fff;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgb(0 0 0 / 45%);
   padding: 0;
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .video .video-placeholder-play button:hover {
-  background: rgba(0, 0, 0, 0.7);
+  background: rgb(0 0 0 / 70%);
   transform: scale(1.08);
 }
 
