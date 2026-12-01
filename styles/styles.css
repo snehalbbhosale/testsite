@@ -16,14 +16,14 @@
   --light-color: #ebeae9;
   --dark-color: #323231;
   --text-color: #f8f7f7;
-  --link-color: #d8c186;
-  --link-hover-color: #bfa970;
+  --link-color: #e2d1a4;
+  --link-hover-color: #d8c186;
   --gold-color: #d8c186;
   --gold-dark: #765f26;
 
   /* fonts */
-  --body-font-family: -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", sans-serif;
-  --heading-font-family: -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", sans-serif;
+  --body-font-family: -apple-system, blinkmacsystemfont, "Segoe UI", roboto, ubuntu, "Helvetica Neue", oxygen, cantarell, sans-serif;
+  --heading-font-family: -apple-system, blinkmacsystemfont, "Segoe UI", roboto, ubuntu, "Helvetica Neue", oxygen, cantarell, sans-serif;
 
   /* body sizes */
   --body-font-size-m: 1.125rem;
@@ -65,8 +65,8 @@ body {
   background-color: #2a2a29;
   color: var(--text-color);
   font-family: var(--body-font-family);
-  font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  font-size: 1rem;
+  line-height: 140%;
 }
 
 main {
@@ -281,6 +281,11 @@ main img {
   height: auto;
 }
 
+main hr {
+  display: none;
+  border: 0;
+}
+
 .icon {
   display: inline-block;
   height: 24px;
@@ -307,35 +312,6 @@ main > .section:first-of-type {
   margin-top: 0;
 }
 
-/* Full-bleed sections — hero, video, teaser; explicit #2a2a29 matches footer */
-main > .section.hero-container,
-main > .section.video-container,
-main > .section.teaser-container {
-  background-color: #2a2a29;
-  margin: 0;
-  padding: 0;
-}
-
-/* Carousel section — light bg (SGWS color--light--gray = #f8f7f7) */
-main > .section.carousel-container {
-  background-color: #f8f7f7;
-  color: #2a2a29;
-  margin: 0;
-}
-
-/* Cards section — dark bg (SGWS sgcorp-container = #2a2a29, cards are #323231) */
-main > .section.cards-container {
-  background-color: #2a2a29;
-  margin: 0;
-  padding: 32px 0;
-}
-
-@media (width >= 992px) {
-  main > .section.cards-container {
-    padding: 56px 0;
-  }
-}
-
 @media (width >= 768px) {
   main > .section > div {
     padding: 0 4.75rem;
@@ -348,7 +324,7 @@ main > .section.cards-container {
   }
 }
 
-/* section metadata */
+/* section metadata — general utilities; block-specific overrides below take priority */
 main .section.light,
 main .section.highlight {
   background-color: var(--light-color);
@@ -381,4 +357,38 @@ main .section.dark a:any-link {
 
 main .section.dark a:hover {
   color: #d8c186;
+}
+
+/* Block-specific section overrides — placed after section metadata to always win */
+main > .section.hero-container,
+main > .section.video-container,
+main > .section.teaser-container {
+  background-color: #2a2a29;
+  margin: 0;
+  padding: 0;
+}
+
+main > .section.carousel-container {
+  background-color: #f8f7f7;
+  color: #2a2a29;
+  margin: 0;
+  padding: 56px 0 0;
+}
+
+@media (width >= 992px) {
+  main > .section.carousel-container {
+    padding: 72px 0 0;
+  }
+}
+
+main > .section.cards-container {
+  background-color: #2a2a29;
+  margin: 0;
+  padding: 32px 0;
+}
+
+@media (width >= 992px) {
+  main > .section.cards-container {
+    padding: 56px 0;
+  }
 }

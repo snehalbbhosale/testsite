@@ -2,7 +2,6 @@ footer {
   background-color: #2a2a29;
   color: #fff;
   font-family: var(--body-font-family);
-  border-top: 1px solid rgb(255 255 255 / 10%);
 }
 
 /* ── Single row: nav columns (left) | social+legal (right) ── */
