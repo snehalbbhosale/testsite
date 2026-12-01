@@ -57,7 +57,7 @@ header nav a:any-link {
 }
 
 header nav a:hover {
-  color: #d8c186;
+  color: #fff;
   text-decoration: none;
 }
 
@@ -279,6 +279,18 @@ header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
 
   header nav .nav-sections .default-content-wrapper > ul > li > ul > li a:hover {
     color: #d8c186;
+  }
+
+  /* Chevron hidden by default; appears only on hover or when dropdown is open */
+  header nav .nav-sections .nav-drop > button::after {
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+
+  header nav .nav-sections .nav-drop > button:hover::after,
+  header nav .nav-sections .nav-drop > button[aria-expanded='true']::after {
+    opacity: 1;
+    border-color: #d8c186;
   }
 }
 
