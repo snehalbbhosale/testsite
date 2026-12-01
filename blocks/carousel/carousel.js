@@ -61,18 +61,18 @@ export default function decorate(block) {
 
   const totalPages = () => Math.ceil(total / getPerPage());
 
+  const updateDots = () => {
+    dotItems.forEach((li, i) => li.classList.toggle('slick-active', i === currentPage));
+    prevBtn.disabled = currentPage === 0;
+    nextBtn.disabled = currentPage >= totalPages() - 1;
+  };
+
   const scrollToPage = (page) => {
     currentPage = Math.max(0, Math.min(page, totalPages() - 1));
     const slideIndex = currentPage * getPerPage();
     const target = slides[slideIndex];
     if (target) ul.scrollTo({ left: target.offsetLeft - ul.offsetLeft, behavior: 'smooth' });
     updateDots();
-  };
-
-  const updateDots = () => {
-    dotItems.forEach((li, i) => li.classList.toggle('slick-active', i === currentPage));
-    prevBtn.disabled = currentPage === 0;
-    nextBtn.disabled = currentPage >= totalPages() - 1;
   };
 
   const rebuildDots = () => {
