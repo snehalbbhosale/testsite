@@ -12,72 +12,65 @@
 
 :root {
   /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
+  --background-color: #2a2a29;
+  --light-color: #ebeae9;
+  --dark-color: #323231;
+  --text-color: #f8f7f7;
+  --link-color: #d8c186;
+  --link-hover-color: #bfa970;
+  --gold-color: #d8c186;
+  --gold-dark: #765f26;
 
   /* fonts */
-  --body-font-family: roboto, roboto-fallback, sans-serif;
-  --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
+  --body-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --heading-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
 
   /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
+  --body-font-size-m: 1.125rem;
+  --body-font-size-s: 1rem;
+  --body-font-size-xs: 0.9375rem;
 
   /* heading sizes */
-  --heading-font-size-xxl: 55px;
-  --heading-font-size-xl: 44px;
-  --heading-font-size-l: 34px;
-  --heading-font-size-m: 27px;
-  --heading-font-size-s: 24px;
-  --heading-font-size-xs: 22px;
+  --heading-font-size-xxl: 3.5rem;
+  --heading-font-size-xl: 2rem;
+  --heading-font-size-l: 1.5rem;
+  --heading-font-size-m: 1.25rem;
+  --heading-font-size-s: 1.125rem;
+  --heading-font-size-xs: 1rem;
 
-  /* nav height */
-  --nav-height: 64px;
-}
-
-/* fallback fonts */
-@font-face {
-  font-family: roboto-condensed-fallback;
-  size-adjust: 88.82%;
-  src: local('Arial');
-}
-
-@font-face {
-  font-family: roboto-fallback;
-  size-adjust: 99.529%;
-  src: local('Arial');
+  /* nav height — matches SGWS fixed header */
+  --nav-height: 84px;
 }
 
 @media (width >= 900px) {
   :root {
     /* body sizes */
-    --body-font-size-m: 18px;
-    --body-font-size-s: 16px;
-    --body-font-size-xs: 14px;
+    --body-font-size-m: 1.125rem;
+    --body-font-size-s: 1rem;
+    --body-font-size-xs: 0.9375rem;
 
     /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
-    --heading-font-size-s: 20px;
-    --heading-font-size-xs: 18px;
+    --heading-font-size-xxl: 3.5rem;
+    --heading-font-size-xl: 1.8125rem;
+    --heading-font-size-l: 1.5rem;
+    --heading-font-size-m: 1.25rem;
+    --heading-font-size-s: 1.125rem;
+    --heading-font-size-xs: 1rem;
   }
 }
 
 body {
   display: none;
   margin: 0;
-  background-color: var(--background-color);
+  background-color: #2a2a29;
   color: var(--text-color);
   font-family: var(--body-font-family);
   font-size: var(--body-font-size-m);
   line-height: 1.6;
+}
+
+main {
+  background-color: #2a2a29;
 }
 
 body.appear {
@@ -107,8 +100,8 @@ h6 {
   margin-top: 0.8em;
   margin-bottom: 0.25em;
   font-family: var(--heading-font-family);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: 400;
+  line-height: 1.2;
   scroll-margin: 40px;
 }
 
@@ -178,17 +171,21 @@ button.button {
   justify-content: center;
   max-width: 100%;
   margin: 0;
-  border: 2px solid transparent;
-  border-radius: 2.4em;
-  padding: 0.5em 1.2em;
+  border: 1px solid transparent;
+  border-radius: 3.125rem;
+  padding: 10px 24px;
   font: inherit;
+  font-size: 1rem;
   font-weight: 500;
-  line-height: 1.25;
+  line-height: normal;
+  min-height: 44px;
+  min-width: 44px;
   text-decoration: none;
   cursor: pointer;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 a.button[aria-disabled="true"],
@@ -199,18 +196,18 @@ button.button:disabled {
 
 a.button.primary,
 button.button.primary {
-  border-color: var(--text-color);
-  background-color: var(--text-color);
-  color: var(--background-color);
+  border-color: #d8c186;
+  background-color: #d8c186;
+  color: #2a2a29;
 }
 
 a.button.primary:hover,
 a.button.primary:focus-visible,
 button.button.primary:hover,
 button.button.primary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--dark-color);
-  color: var(--light-color);
+  border-color: #bfa970;
+  background-color: #bfa970;
+  color: #2a2a29;
 }
 
 a.button.primary[aria-disabled="true"],
@@ -221,7 +218,7 @@ button.button.primary:disabled:hover,
 button.button.primary:disabled:focus-visible {
   background-color: var(--light-color);
   border-color: var(--light-color);
-  color: var(--dark-color);
+  color: #6d6965;
 }
 
 a.button.secondary,
@@ -301,18 +298,53 @@ main > .section {
 }
 
 main > .section > div {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: auto;
-  padding: 0 24px;
+  padding: 0 1.5rem;
 }
 
 main > .section:first-of-type {
   margin-top: 0;
 }
 
-@media (width >= 900px) {
+/* Full-bleed sections — hero, video, teaser; explicit #2a2a29 matches footer */
+main > .section.hero-container,
+main > .section.video-container,
+main > .section.teaser-container {
+  background-color: #2a2a29;
+  margin: 0;
+  padding: 0;
+}
+
+/* Carousel section — light bg (SGWS color--light--gray = #f8f7f7) */
+main > .section.carousel-container {
+  background-color: #f8f7f7;
+  color: #2a2a29;
+  margin: 0;
+}
+
+/* Cards section — dark bg (SGWS sgcorp-container = #2a2a29, cards are #323231) */
+main > .section.cards-container {
+  background-color: #2a2a29;
+  margin: 0;
+  padding: 32px 0;
+}
+
+@media (width >= 992px) {
+  main > .section.cards-container {
+    padding: 56px 0;
+  }
+}
+
+@media (width >= 768px) {
   main > .section > div {
-    padding: 0 32px;
+    padding: 0 4.75rem;
+  }
+}
+
+@media (width >= 992px) {
+  main > .section > div {
+    padding: 0 8.625rem;
   }
 }
 
@@ -322,4 +354,31 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+
+main .section.dark {
+  background-color: #323231;
+  margin: 0;
+  padding: 40px 0;
+}
+
+main .section.dark h1,
+main .section.dark h2,
+main .section.dark h3,
+main .section.dark h4,
+main .section.dark h5,
+main .section.dark h6 {
+  color: #ffffff;
+}
+
+main .section.dark p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+main .section.dark a:any-link {
+  color: #e2d1a4;
+}
+
+main .section.dark a:hover {
+  color: #d8c186;
 }
