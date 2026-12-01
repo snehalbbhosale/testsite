@@ -8,8 +8,7 @@ export default function decorate(block) {
 
   if (cols.length >= 2) {
     // Two-column document: left = title, right = desc+CTA
-    titleDiv = cols[0];
-    descDiv = cols[1];
+    [titleDiv, descDiv] = cols;
     titleDiv.classList.add('hero-title');
     descDiv.classList.add('hero-desc');
   } else if (cols.length === 1) {
