@@ -1,0 +1,17 @@
+{
+  "project": "SGWS Testsite",
+  "host": "main--testsite--snehalbbhosale.aem.live",
+  "previewHost": "main--testsite--snehalbbhosale.aem.page",
+  "plugins": [
+    {
+      "id": "assets",
+      "title": "Assets",
+      "environments": ["edit"],
+      "url": "https://experience.adobe.com/solutions/CQ-assets-selectors/assets-selector.html",
+      "passConfig": true,
+      "passReferrer": true,
+      "isPalette": true,
+      "paletteRect": "top: 50px; right: 10px; bottom: 10px; width: 390px;"
+    }
+  ]
+}
