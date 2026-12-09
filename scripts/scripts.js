@@ -12,10 +12,6 @@ import {
   buildBlock,
 } from './aem.js';
 
-// Dynamic Media with OpenAPI delivery config
-window.hlx = window.hlx || {};
-window.hlx.assetDelivery = 'https://delivery-p51102-e319067.adobeaemcloud.com';
-
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
     createHTML: (s) => s, // avoid stack overflow
