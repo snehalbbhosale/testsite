@@ -328,8 +328,39 @@ main > .section:first-of-type {
 main .section.light,
 main .section.highlight {
   background-color: var(--light-color);
+  color: #2a2a29;
   margin: 0;
   padding: 40px 0;
+}
+
+main .section.light h1,
+main .section.light h2,
+main .section.light h3,
+main .section.light h4,
+main .section.light h5,
+main .section.light h6,
+main .section.highlight h1,
+main .section.highlight h2,
+main .section.highlight h3,
+main .section.highlight h4,
+main .section.highlight h5,
+main .section.highlight h6 {
+  color: #2a2a29;
+}
+
+main .section.light p,
+main .section.highlight p {
+  color: #2a2a29;
+}
+
+main .section.light a:any-link,
+main .section.highlight a:any-link {
+  color: #765f26;
+}
+
+main .section.light a:hover,
+main .section.highlight a:hover {
+  color: #2a2a29;
 }
 
 main .section.dark {
@@ -377,6 +408,28 @@ main > .section.teaser-container {
   main > .section.teaser-container {
     padding: 3.5rem 0;
   }
+}
+
+main > .section.teaser-container.light {
+  background-color: var(--light-color);
+  color: #2a2a29;
+}
+
+main > .section.teaser-container.light h1,
+main > .section.teaser-container.light h2,
+main > .section.teaser-container.light h3,
+main > .section.teaser-container.light h4,
+main > .section.teaser-container.light h5,
+main > .section.teaser-container.light h6 {
+  color: #2a2a29;
+}
+
+main > .section.teaser-container.light p {
+  color: #2a2a29;
+}
+
+main > .section.teaser-container.light a:any-link {
+  color: #765f26;
 }
 
 main > .section.carousel-container {
