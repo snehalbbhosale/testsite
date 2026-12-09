@@ -20,9 +20,11 @@ async function fetchConf(path) {
   }
 
   try {
-    const { context } = await DA_SDK;
+    const { context, token } = await DA_SDK;
     const configUrl = `https://content.da.live/${context.org}/${context.repo}/.da/config.json`;
-    const response = await fetch(configUrl);
+    const response = await fetch(configUrl, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
 
     if (!response.ok) {
       return null;
